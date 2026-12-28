@@ -22,6 +22,6 @@ The newest one is always on zen.teamolaf.com, with the install steps.
 
 - Free, no account. The only network use is a daily update check, which you can turn off.
 - macOS 13 or later, Apple silicon and Intel.
-- Questions: hello@olafzen.com
+- Questions: support@teamolaf.com
 
 Made by [Team Olaf](https://www.teamolaf.com).
